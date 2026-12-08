@@ -1,4 +1,5 @@
 # Apple IDE/build
+.worktrees/
 .DS_Store
 DerivedData/
 *.xcuserstate
